@@ -1,0 +1,36 @@
+AORUS MASTER 16 AM6H is a flagship gaming and AI laptop lineup. The series includes three core variants: BZH, BYH, and BXH.
+
+AORUS MASTER 16 AM6H-BZH has an NVIDIA GeForce RTX 5090 Laptop GPU with 24GB GDDR7, 175W Maximum Graphics Power with Dynamic Boost, and AI Boost 1797 MHz (1597 MHz Boost Clock + 200 MHz OC).
+
+AORUS MASTER 16 AM6H-BYH has an NVIDIA GeForce RTX 5080 Laptop GPU with 16GB GDDR7, 175W Maximum Graphics Power with Dynamic Boost, and AI Boost 1860 MHz (1660 MHz Boost Clock + 200 MHz OC).
+
+AORUS MASTER 16 AM6H-BXH has an NVIDIA GeForce RTX 5070 Ti Laptop GPU with 12GB GDDR7, 140W Maximum Graphics Power with Dynamic Boost, and AI Boost 1950 MHz (1750 MHz Boost Clock + 200 MHz OC).
+
+All AORUS MASTER 16 AM6H variants share the following common hardware details:
+
+AORUS MASTER 16 AM6H (BZH/BYH/BXH) uses an Intel Core Ultra 9 Processor 275HX with 36MB cache, up to 5.4 GHz, 24 cores, and 24 threads.
+
+The display is a 16-inch 16:10 OLED WQXGA panel (2560×1600) with 240Hz refresh rate, 1ms response, DCI-P3 100%, 500 nits peak brightness, and 1,000,000:1 contrast ratio. It supports NVIDIA G-SYNC, NVIDIA Advanced Optimus, VESA DisplayHDR True Black 500, VESA ClearMR 10000, Pantone Validated, TÜV Rheinland Low Blue Light, and Dolby Vision.
+
+Memory supports up to 64GB DDR5 5600MHz in two SO-DIMM sockets.
+
+Storage includes 1x PCIe Gen5 M.2 slot and 1x PCIe Gen4x4 M.2 slot, with support for up to 4TB PCIe NVMe M.2 SSD.
+
+The keyboard is a 3-zone RGB backlit keyboard with up to 1.7mm key travel and N-Key rollover support.
+
+Left side ports include 1 x DC-in, 1 x RJ-45, 1 x HDMI 2.1, 1 x USB Type-A with USB 3.2 Gen2, and 1 x USB Type-C with Thunderbolt 5 supporting USB4, DisplayPort 2.1, and Power Delivery 3.0.
+Right side ports include 1 x USB Type-A with USB 3.2 Gen2, 1 x USB Type-C with Thunderbolt 4 supporting USB4, DisplayPort 1.4, and Power Delivery 3.0, 1 x MicroSD (UHS-II), and 1 x audio jack for mic/headphone combo.
+
+Audio includes 4x 2W speakers, built-in array microphone, Dolby Atmos, and Smart Amp Technology.
+
+Connectivity is WiFi 7 (802.11be 2x2), 1Gb LAN, and Bluetooth v5.4.
+
+The webcam is FHD 1080p IR with built-in array microphone and supports Windows Hello Face Authentication.
+
+Security features include firmware-based TPM and Intel Platform Trust Technology (Intel PTT).
+
+The laptop is equipped with a Li-ion 99Wh battery and a 330W AC adapter.
+Physical dimensions are 357 x 254 x 23~29.9 mm, with a weight of approximately 2.5 kg.
+Color is Dark Tide.
+
+Operating system options are Windows 11 Pro, Windows 11 Home, or UEFI Shell OS.

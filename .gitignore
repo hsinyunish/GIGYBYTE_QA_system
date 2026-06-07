@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.env.*
+*.log
+*.npz
+models/
+*.gguf
+.vscode/
+.venv/
+.uv_cache/
+.hf_cache/
+data/chunks.json

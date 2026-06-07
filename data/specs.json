@@ -1,0 +1,94 @@
+{
+  "product_name": "AORUS MASTER 16 AM6H",
+  "variants": {
+    "BZH": {
+      "model_name": "AORUS MASTER 16 AM6H-BZH",
+      "gpu": "NVIDIA GeForce RTX 5090 Laptop GPU",
+      "vram": "24GB GDDR7",
+      "max_tgp": "175W Maximum Graphics Power with Dynamic Boost",
+      "ai_boost": "1797 MHz (1597 MHz Boost Clock + 200 MHz OC)"
+    },
+    "BYH": {
+      "model_name": "AORUS MASTER 16 AM6H-BYH",
+      "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "vram": "16GB GDDR7",
+      "max_tgp": "175W Maximum Graphics Power with Dynamic Boost",
+      "ai_boost": "1860 MHz (1660 MHz Boost Clock + 200 MHz OC)"
+    },
+    "BXH": {
+      "model_name": "AORUS MASTER 16 AM6H-BXH",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+      "vram": "12GB GDDR7",
+      "max_tgp": "140W Maximum Graphics Power with Dynamic Boost",
+      "ai_boost": "1950 MHz (1750 MHz Boost Clock + 200 MHz OC)"
+    }
+  },
+  "shared": {
+    "positioning": "Flagship Gaming & AI Laptop",
+    "operating_system": [
+      "Windows 11 Pro",
+      "Windows 11 Home",
+      "UEFI Shell OS"
+    ],
+    "cpu": "Intel Core Ultra 9 Processor 275HX (36MB cache, up to 5.4 GHz, 24 cores, 24 threads)",
+    "display": "16-inch 16:10 OLED WQXGA (2560×1600) 240Hz, 1ms, DCI-P3 100%, 500 nits peak, 1,000,000:1",
+    "display_features": [
+      "NVIDIA G-SYNC",
+      "NVIDIA Advanced Optimus",
+      "VESA DisplayHDR True Black 500",
+      "VESA ClearMR 10000",
+      "Pantone Validated",
+      "TÜV Rheinland Low Blue Light",
+      "Dolby Vision"
+    ],
+    "memory": "Up to 64GB DDR5 5600MHz (2x SO-DIMM sockets)",
+    "storage": [
+      "1x PCIe Gen5 M.2 slot",
+      "1x PCIe Gen4x4 M.2 slot"
+    ],
+    "max_storage": "Up to 4TB PCIe NVMe M.2 SSD",
+    "keyboard": "3-zone RGB backlit keyboard, up to 1.7mm key travel, N-Key rollover",
+    "ports": {
+      "left": [
+        "1 x DC-in",
+        "1 x RJ-45",
+        "1 x HDMI 2.1",
+        "1 x USB Type-A (USB 3.2 Gen2)",
+        "1 x USB Type-C with Thunderbolt 5 (USB4, DisplayPort 2.1, Power Delivery 3.0)"
+      ],
+      "right": [
+        "1 x USB Type-A (USB 3.2 Gen2)",
+        "1 x USB Type-C with Thunderbolt 4 (USB4, DisplayPort 1.4, Power Delivery 3.0)",
+        "1 x MicroSD (UHS-II)",
+        "1 x Audio jack (mic/headphone combo)"
+      ]
+    },
+    "audio": [
+      "4x 2W speakers",
+      "Built-in array microphone",
+      "Dolby Atmos",
+      "Smart Amp Technology"
+    ],
+    "connectivity": [
+      "WiFi 7 (802.11be 2x2)",
+      "1Gb LAN",
+      "Bluetooth v5.4"
+    ],
+    "webcam": "FHD (1080p) IR webcam with built-in array microphone",
+    "security": [
+      "Windows Hello face authentication",
+      "Firmware-based TPM",
+      "Intel Platform Trust Technology (Intel PTT)"
+    ],
+    "battery": "Li-ion 99Wh",
+    "adapter": "330W AC adapter",
+    "dimensions": "357 x 254 x 23~29.9 mm",
+    "weight": "~2.5 kg",
+    "color": "Dark Tide"
+  },
+  "notes": [
+    "Storage capacity may differ by country and region.",
+    "Specifications may vary based on configuration and manufacturing.",
+    "Warranty coverage depends on local dealers and product conditions."
+  ]
+}
